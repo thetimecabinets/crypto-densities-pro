@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-07-03",
-    "value": 21,
-    "status": "Extreme Fear"
-  },
-  {
     "date": "2026-07-04",
     "value": 22,
     "status": "Extreme Fear"
@@ -897,6 +892,11 @@
   {
     "date": "2026-12-29",
     "value": 12,
+    "status": "Extreme Fear"
+  },
+  {
+    "date": "2026-12-30",
+    "value": 10,
     "status": "Extreme Fear"
   }
 ]
